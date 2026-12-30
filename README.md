@@ -16,9 +16,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/trinhdaiphuc/bigquery-rs/pull/3) in [trinhdaiphuc/bigquery-rs](https://github.com/trinhdaiphuc/bigquery-rs)
-2. 💪 Opened PR [#3](https://github.com/trinhdaiphuc/bigquery-rs/pull/3) in [trinhdaiphuc/bigquery-rs](https://github.com/trinhdaiphuc/bigquery-rs)
-3. 🎉 Merged PR [#2](https://github.com/trinhdaiphuc/bigquery-rs/pull/2) in [trinhdaiphuc/bigquery-rs](https://github.com/trinhdaiphuc/bigquery-rs)
-4. 💪 Opened PR [#2](https://github.com/trinhdaiphuc/bigquery-rs/pull/2) in [trinhdaiphuc/bigquery-rs](https://github.com/trinhdaiphuc/bigquery-rs)
-5. 🎉 Merged PR [#1](https://github.com/trinhdaiphuc/bigquery-rs/pull/1) in [trinhdaiphuc/bigquery-rs](https://github.com/trinhdaiphuc/bigquery-rs)
+1. 💪 Opened PR [#2](https://github.com/trinhdaiphuc/discord-lol-champions/pull/2) in [trinhdaiphuc/discord-lol-champions](https://github.com/trinhdaiphuc/discord-lol-champions)
+2. 🎉 Merged PR [#3](https://github.com/trinhdaiphuc/bigquery-rs/pull/3) in [trinhdaiphuc/bigquery-rs](https://github.com/trinhdaiphuc/bigquery-rs)
+3. 💪 Opened PR [#3](https://github.com/trinhdaiphuc/bigquery-rs/pull/3) in [trinhdaiphuc/bigquery-rs](https://github.com/trinhdaiphuc/bigquery-rs)
+4. 🎉 Merged PR [#2](https://github.com/trinhdaiphuc/bigquery-rs/pull/2) in [trinhdaiphuc/bigquery-rs](https://github.com/trinhdaiphuc/bigquery-rs)
+5. 💪 Opened PR [#2](https://github.com/trinhdaiphuc/bigquery-rs/pull/2) in [trinhdaiphuc/bigquery-rs](https://github.com/trinhdaiphuc/bigquery-rs)
 <!--END_SECTION:activity-->
